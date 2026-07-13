@@ -20,6 +20,7 @@ Important notes:
 - For human-readable docs visit https://www.servicenow.com/docs
 - Raw markdown URL pattern: `https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/{branch}/markdown/{publication}/{file}` or `markdown/{publication}/{product}/{file}`
 - Substitute `{branch}` with any family name listed above
+- file https://raw.githubusercontent.com/ServiceNow/ServiceNowDocs/australia/markdown/sn-docs-synonym-terms-enus.md provides synonyms for official terms.
 
 ## Documents
 
